@@ -14,3 +14,5 @@ The following is the design/architecture and other details about this project
 ![](https://github.com/DotComz/A-List/blob/develop/images/EZShop.010.jpg)
 ![](https://github.com/DotComz/A-List/blob/develop/images/EZShop.011.jpg)
 ![](https://github.com/DotComz/A-List/blob/develop/images/EZShop.012.jpg)
+![](https://github.com/DotComz/A-List/blob/develop/images/EZShop.013.jpg)
+![](https://github.com/DotComz/A-List/blob/develop/images/EZShop.014.jpg)
